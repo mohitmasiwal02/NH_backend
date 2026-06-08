@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma *)",
+      "Bash(ls /home/tt-18/Mohit/test_next/ 2>/dev/null)",
+      "Read(//home/tt-18/Mohit/test_next/**)",
+      "Bash(npm -v)",
+      "Bash(mkdir -p /home/tt-18/Mohit/test_next/NH_frontend)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --yes)"
+    ],
+    "additionalDirectories": [
+      "/home/tt-18/Mohit/test_next/NH_frontend"
+    ]
+  }
+}
